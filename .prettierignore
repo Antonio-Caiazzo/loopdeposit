@@ -1,0 +1,10 @@
+node_modules
+.next
+artifacts
+.local
+cache
+package-lock.json
+experiments/results
+lib/abi.json
+next-env.d.ts
+test-results
