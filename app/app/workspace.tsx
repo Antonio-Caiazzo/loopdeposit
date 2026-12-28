@@ -45,6 +45,17 @@ const names: Record<string, string> = {
   Returned: "Reso confermato",
   Withdrawn: "Credito ritirato",
 };
+const receipts: Record<string, string> = {
+  prepareCheckout:
+    "Prenotazione pronta. Ora il cliente può versare la cauzione.",
+  checkout: "Cauzione versata. Puoi ritirare il contenitore.",
+  returnContainer: "Reso registrato. Il cliente può ritirare il credito.",
+  withdrawRefund: "Credito trasferito al tuo wallet.",
+  cancelCheckout: "Il contenitore è di nuovo disponibile.",
+  registerMerchant: "Operatore autorizzato.",
+  revokeMerchant: "Autorizzazione revocata.",
+  registerContainer: "Contenitore aggiunto all’inventario.",
+};
 const short = (v: string) => v.slice(0, 6) + "…" + v.slice(-4);
 const status = (item: Item) =>
   item.release
@@ -162,6 +173,7 @@ export default function Workspace() {
     setTab("account");
   }
   function changeUser(i: number, w = "") {
+    if (i === index && w === wallet) return;
     change.current++;
     setData(undefined);
     setWallet(w);
@@ -173,6 +185,7 @@ export default function Workspace() {
     setTab("account");
   }
   async function handleWallet() {
+    const nonce = change.current;
     if (wallet) {
       changeUser(4);
       return;
@@ -181,7 +194,10 @@ export default function Workspace() {
       setBusy(true);
       changeUser(4, getAddress(await connect()));
     } catch (e) {
-      setNote(message(e));
+      if (nonce === change.current) {
+        setNote(message(e));
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
     } finally {
       setBusy(false);
     }
@@ -240,10 +256,14 @@ export default function Workspace() {
       if (nonce === change.current) {
         if (selected) selectCode(selected);
         setChecked("");
-        setNote("Confermata · " + short(hash));
+        setNote("Confermata · " + short(hash) + " — " + receipts[method]);
+        window.scrollTo({ top: 0, behavior: "instant" });
       }
     } catch (e) {
-      setNote(message(e));
+      if (nonce === change.current) {
+        setNote(message(e));
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
     } finally {
       refresh();
       setBusy(false);
@@ -266,6 +286,7 @@ export default function Workspace() {
       }
     } catch (err) {
       setNote(message(err));
+      window.scrollTo({ top: 0, behavior: "instant" });
     }
   }
   function history(list: Entry[]) {
@@ -415,7 +436,9 @@ export default function Workspace() {
         </div>
         {tab === "network" ? (
           <>
-            <h1>Rete di prova</h1>
+            <h1>
+              Rete <em>di prova</em>
+            </h1>
             <div className="stats">
               {[
                 [s.items.length, "Contenitori"],
@@ -451,7 +474,19 @@ export default function Workspace() {
           </>
         ) : (
           <>
-            <h1>{merchant ? actor(user) : "I miei contenitori"}</h1>
+            <h1>
+              {merchant && actor(user).startsWith("Bar ") ? (
+                <>
+                  Bar <em>{actor(user).slice(4)}</em>
+                </>
+              ) : merchant ? (
+                actor(user)
+              ) : (
+                <>
+                  I miei <em>contenitori</em>
+                </>
+              )}
+            </h1>
             <div className="summaryBox">
               {merchant ? (
                 <>

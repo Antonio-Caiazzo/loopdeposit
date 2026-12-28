@@ -21,7 +21,9 @@ export default function Lab() {
     <>
       <Header />
       <main id="main" className="lab wrap">
-        <h1>Research Lab</h1>
+        <h1>
+          Research <em>Lab</em>
+        </h1>
         <p className="intro">
           Misure archiviate del{" "}
           {new Date(meta.at).toLocaleDateString("it-IT", { timeZone: "UTC" })}.

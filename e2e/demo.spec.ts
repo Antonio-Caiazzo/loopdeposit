@@ -21,8 +21,15 @@ test("Dal Bar A al Bar B, credito, prelievo e duplicato", async ({
       timeout: 15000,
     });
   await page.goto("/");
+  await page.emulateMedia({ reducedMotion: "reduce", colorScheme: "dark" });
+  await page.evaluate(() => document.fonts.ready);
+  await expect(page.locator("body")).toHaveCSS(
+    "background-color",
+    "rgb(255, 255, 255)",
+  );
   await page.screenshot({ path: ".local/desktop.png" });
   await page.getByRole("link", { name: "Prova la demo" }).click();
+  await expect(page.getByLabel("Account demo")).toHaveValue("1");
   await as(1);
   await button("Usa Cliente 1").click();
   await button("Prepara consegna").click();
@@ -34,6 +41,8 @@ test("Dal Bar A al Bar B, credito, prelievo e duplicato", async ({
   await expect(
     page.getByText("Riporta il contenitore", { exact: false }),
   ).toBeVisible();
+  await expect(page.getByRole("status")).toContainText("Cauzione versata");
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
   await page.screenshot({ path: ".local/loan.png", fullPage: true });
   await as(2);
   await expect(button("Conferma reso")).toBeDisabled();
@@ -60,6 +69,12 @@ test("Mobile, ricerca manuale, QR, amministrazione e rete", async ({
 }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/");
+  await page.emulateMedia({ reducedMotion: "reduce", colorScheme: "dark" });
+  await page.evaluate(() => document.fonts.ready);
+  await expect(page.locator("body")).toHaveCSS(
+    "background-color",
+    "rgb(255, 255, 255)",
+  );
   await page.screenshot({ path: ".local/mobile.png", fullPage: true });
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
     375,
@@ -145,6 +160,10 @@ test("Research Lab e dati scaricabili", async ({ page, request }) => {
   await expect(page.getByText("Duplicati bloccati")).toBeVisible();
   await expect(page.locator(".gas")).toHaveCount(4);
   await page.screenshot({ path: ".local/lab.png", fullPage: true });
+  await page.setViewportSize({ width: 375, height: 812 });
+  await expect
+    .poll(() => page.evaluate(() => document.documentElement.scrollWidth))
+    .toBe(375);
   const r = await request.get("/api/results?type=csv");
   expect((await r.text()).trim().split("\n")).toHaveLength(121);
   expect(

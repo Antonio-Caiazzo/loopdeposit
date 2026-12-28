@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/manrope/index.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
 import "@fontsource-variable/dm-sans/index.css";
 import "./style.css";
 export const metadata: Metadata = {
