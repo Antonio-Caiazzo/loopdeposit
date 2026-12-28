@@ -1,0 +1,869 @@
+{
+  "meta": {
+    "at": "2026-12-28T15:10:29.023Z",
+    "revision": "b1991247332a32211f49cbc559df3e92998d2e99",
+    "node": "v24.4.0",
+    "hardhat": "3.25.0",
+    "solc": "0.8.30+commit.73712a01.Emscripten.clang",
+    "cpu": "Apple M1",
+    "os": "darwin 27.0.0 arm64",
+    "ramGiB": 16,
+    "depositWei": "10000000000000000",
+    "operators": 3,
+    "customers": 5
+  },
+  "rq1": {
+    "events": [
+      {
+        "cycle": 1,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 2,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 3,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 4,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 5,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 6,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 7,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 8,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 9,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      },
+      {
+        "cycle": 10,
+        "unauthorizedBlocked": true,
+        "legitimate": true,
+        "duplicateBlocked": true
+      }
+    ],
+    "checks": [
+      {
+        "i": 0,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 0,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 0,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 0,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 0,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 0,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 1,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 1,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 1,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 1,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 1,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 1,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 2,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 2,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 2,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 2,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 2,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 2,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 3,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 3,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 3,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 3,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 3,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 3,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 4,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 4,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 4,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 4,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 4,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 4,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 5,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 5,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 5,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 5,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 5,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 5,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 6,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 6,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 6,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 6,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 6,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 6,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 7,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 7,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 7,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 7,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 7,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 7,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 8,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 8,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 8,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 8,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 8,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 8,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 9,
+        "stage": "reserved",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      },
+      {
+        "i": 9,
+        "stage": "borrowed",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 9,
+        "stage": "unauthorized",
+        "active": "10000000000000000",
+        "owed": "0",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 9,
+        "stage": "returned",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 9,
+        "stage": "duplicate",
+        "active": "0",
+        "owed": "10000000000000000",
+        "balance": "10000000000000000",
+        "ok": true
+      },
+      {
+        "i": 9,
+        "stage": "withdrawn",
+        "active": "0",
+        "owed": "0",
+        "balance": "0",
+        "ok": true
+      }
+    ]
+  },
+  "rq2": [
+    {
+      "mode": "Pull",
+      "closed": true,
+      "creditWei": "10000000000000000",
+      "activeWei": "0",
+      "independent": true,
+      "paidOnRetryWei": "10000000000000000"
+    },
+    {
+      "mode": "Push",
+      "closed": false,
+      "creditWei": "0",
+      "activeWei": "10000000000000000",
+      "independent": true,
+      "paidOnRetryWei": "10000000000000000"
+    }
+  ],
+  "rq3": [
+    {
+      "n": 10,
+      "total": {
+        "evm": {
+          "mean": 40.08710849999952,
+          "p50": 36.49825100000089,
+          "p95": 60.175374999998894
+        },
+        "central": {
+          "mean": 0.10740420000006452,
+          "p50": 0.09387400000014168,
+          "p95": 0.18495900000016263
+        },
+        "gas": {
+          "mean": 275544,
+          "p50": 277254,
+          "p95": 277254
+        }
+      },
+      "evmRate": 24.945675490663337,
+      "centralRate": 9310.622862042632,
+      "ops": [
+        {
+          "op": "prepareCheckout",
+          "evm": {
+            "mean": 9.772658599999886,
+            "p50": 8.367500000000291,
+            "p95": 17.20174999999972
+          },
+          "central": {
+            "mean": 0.039175199999954204,
+            "p50": 0.03970799999933661,
+            "p95": 0.058417000000190455
+          },
+          "gas": {
+            "mean": 84698,
+            "p50": 86408,
+            "p95": 86408
+          }
+        },
+        {
+          "op": "checkout",
+          "evm": {
+            "mean": 10.761945599999853,
+            "p50": 8.992957999999817,
+            "p95": 22.687749999999596
+          },
+          "central": {
+            "mean": 0.019512400000030537,
+            "p50": 0.01724999999987631,
+            "p95": 0.02991600000041217
+          },
+          "gas": {
+            "mean": 65160,
+            "p50": 65160,
+            "p95": 65160
+          }
+        },
+        {
+          "op": "returnContainer",
+          "evm": {
+            "mean": 10.40052089999981,
+            "p50": 9.612541999999848,
+            "p95": 12.557999999999993
+          },
+          "central": {
+            "mean": 0.029441600000018296,
+            "p50": 0.025249999999687134,
+            "p95": 0.0625
+          },
+          "gas": {
+            "mean": 89572,
+            "p50": 89572,
+            "p95": 89572
+          }
+        },
+        {
+          "op": "withdrawRefund",
+          "evm": {
+            "mean": 9.151983399999972,
+            "p50": 8.859708999999384,
+            "p95": 11.990208999999595
+          },
+          "central": {
+            "mean": 0.019275000000061483,
+            "p50": 0.013249999999970896,
+            "p95": 0.0472090000002936
+          },
+          "gas": {
+            "mean": 36114,
+            "p50": 36114,
+            "p95": 36114
+          }
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "total": {
+        "evm": {
+          "mean": 36.66203330000026,
+          "p50": 35.84504199999992,
+          "p95": 43.24412400000074
+        },
+        "central": {
+          "mean": 0.05151700000005803,
+          "p50": 0.04787600000145176,
+          "p95": 0.0773749999998472
+        },
+        "gas": {
+          "mean": 277254,
+          "p50": 277254,
+          "p95": 277254
+        }
+      },
+      "evmRate": 27.276174014058103,
+      "centralRate": 19411.06819106069,
+      "ops": [
+        {
+          "op": "prepareCheckout",
+          "evm": {
+            "mean": 8.953266900000107,
+            "p50": 7.969167000000198,
+            "p95": 15.974291000000449
+          },
+          "central": {
+            "mean": 0.021575000000120782,
+            "p50": 0.018166000000746862,
+            "p95": 0.036750000000211
+          },
+          "gas": {
+            "mean": 86408,
+            "p50": 86408,
+            "p95": 86408
+          }
+        },
+        {
+          "op": "checkout",
+          "evm": {
+            "mean": 8.792541600000186,
+            "p50": 9.166333000000122,
+            "p95": 9.977834000000257
+          },
+          "central": {
+            "mean": 0.011271000000033383,
+            "p50": 0.011417000000619737,
+            "p95": 0.015833000000384345
+          },
+          "gas": {
+            "mean": 65160,
+            "p50": 65160,
+            "p95": 65160
+          }
+        },
+        {
+          "op": "returnContainer",
+          "evm": {
+            "mean": 9.518624799999817,
+            "p50": 8.854749999999513,
+            "p95": 12.119832999999744
+          },
+          "central": {
+            "mean": 0.01135020000010627,
+            "p50": 0.009374999999636202,
+            "p95": 0.016666999999870313
+          },
+          "gas": {
+            "mean": 89572,
+            "p50": 89572,
+            "p95": 89572
+          }
+        },
+        {
+          "op": "withdrawRefund",
+          "evm": {
+            "mean": 9.397600000000148,
+            "p50": 9.431375000000116,
+            "p95": 12.161458000000493
+          },
+          "central": {
+            "mean": 0.0073207999997976,
+            "p50": 0.006292000000030384,
+            "p95": 0.009583000000020547
+          },
+          "gas": {
+            "mean": 36114,
+            "p50": 36114,
+            "p95": 36114
+          }
+        }
+      ]
+    },
+    {
+      "n": 100,
+      "total": {
+        "evm": {
+          "mean": 39.0925833000003,
+          "p50": 34.629791000000296,
+          "p95": 59.896334000000024
+        },
+        "central": {
+          "mean": 0.05782070000032036,
+          "p50": 0.05370700000003126,
+          "p95": 0.09179200000016863
+        },
+        "gas": {
+          "mean": 277254,
+          "p50": 277254,
+          "p95": 277254
+        }
+      },
+      "evmRate": 25.580299780290865,
+      "centralRate": 17294.844233889584,
+      "ops": [
+        {
+          "op": "prepareCheckout",
+          "evm": {
+            "mean": 8.798587399999906,
+            "p50": 8.379541000000245,
+            "p95": 10.999166000000514
+          },
+          "central": {
+            "mean": 0.02509569999992891,
+            "p50": 0.021834000000126252,
+            "p95": 0.052458000000115135
+          },
+          "gas": {
+            "mean": 86408,
+            "p50": 86408,
+            "p95": 86408
+          }
+        },
+        {
+          "op": "checkout",
+          "evm": {
+            "mean": 8.666800100000183,
+            "p50": 8.584125000000313,
+            "p95": 11.46887500000048
+          },
+          "central": {
+            "mean": 0.010674999999991996,
+            "p50": 0.009750000000167347,
+            "p95": 0.013541999999688414
+          },
+          "gas": {
+            "mean": 65160,
+            "p50": 65160,
+            "p95": 65160
+          }
+        },
+        {
+          "op": "returnContainer",
+          "evm": {
+            "mean": 9.87390430000023,
+            "p50": 8.89020900000014,
+            "p95": 13.955791999999747
+          },
+          "central": {
+            "mean": 0.01402090000028693,
+            "p50": 0.010707999999794993,
+            "p95": 0.028125000000727596
+          },
+          "gas": {
+            "mean": 89572,
+            "p50": 89572,
+            "p95": 89572
+          }
+        },
+        {
+          "op": "withdrawRefund",
+          "evm": {
+            "mean": 11.753291499999978,
+            "p50": 9.647375000000466,
+            "p95": 31.39887499999986
+          },
+          "central": {
+            "mean": 0.008029100000112522,
+            "p50": 0.008459000000584638,
+            "p95": 0.012124999999286956
+          },
+          "gas": {
+            "mean": 36114,
+            "p50": 36114,
+            "p95": 36114
+          }
+        }
+      ]
+    }
+  ]
+}

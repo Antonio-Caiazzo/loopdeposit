@@ -4,5 +4,5 @@
 - [x] #2 Contratto, simulazione e deploy
 - [x] #3 Frontend e QR
 - [x] #4 Verifica di sicurezza
-- [ ] #5 Misure e laboratorio
+- [x] #5 Misure e laboratorio
 - [ ] #6 Documenti e demo

@@ -1,0 +1,102 @@
+.lab {
+  max-width: 970px;
+  padding: 24px 0 70px;
+}
+.lab section {
+  padding: 36px 0;
+  border-top: 1px solid var(--line);
+}
+.lab h1 {
+  font-size: clamp(46px, 6vw, 80px);
+}
+.lab h2 {
+  font-size: clamp(26px, 3vw, 38px);
+}
+.lab h3 {
+  font-size: 22px;
+}
+.lab p {
+  max-width: 72ch;
+  line-height: 1.6;
+  margin: 18px 0;
+  font-size: 17px;
+}
+.lab .intro {
+  font-size: 20px;
+  max-width: 62ch;
+}
+.lab .actions {
+  margin: 28px 0 46px;
+  gap: 12px;
+}
+.lab .summaryBox {
+  margin: 26px 0;
+}
+.lab .scroll,
+.lab details {
+  overflow-x: auto;
+}
+.lab table {
+  width: 100%;
+  margin: 16px 0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.lab td,
+.lab th {
+  padding: 13px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+.lab tr :first-child {
+  text-align: left;
+}
+.lab thead {
+  background: #e5f1e7;
+}
+.gas {
+  display: grid;
+  grid-template-columns: 125px 1fr 72px;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.gas b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.gas div,
+.gas i {
+  display: block;
+  height: 20px;
+  background: #dce9df;
+  border-radius: 4px;
+}
+.gas i {
+  background: var(--green);
+}
+.lab figure {
+  margin: 30px 0 45px;
+}
+@media (max-width: 600px) {
+  .gas {
+    grid-template-columns: 100px 1fr 56px;
+    font-size: 14px;
+    gap: 8px;
+  }
+  .lab .summaryBox {
+    display: grid;
+    padding: 22px;
+  }
+  .lab .summaryBox div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .lab .summaryBox b {
+    font-size: 20px;
+  }
+  .lab table {
+    font-size: 14px;
+  }
+}

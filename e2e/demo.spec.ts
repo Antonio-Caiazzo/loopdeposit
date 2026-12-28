@@ -140,3 +140,14 @@ test("Provider EIP-1193 locale e rifiuto della rete errata", async ({
     timeout: 15000,
   });
 });
+test("Research Lab e dati scaricabili", async ({ page, request }) => {
+  await page.goto("/lab");
+  await expect(page.getByText("Duplicati bloccati")).toBeVisible();
+  await expect(page.locator(".gas")).toHaveCount(4);
+  await page.screenshot({ path: ".local/lab.png", fullPage: true });
+  const r = await request.get("/api/results?type=csv");
+  expect((await r.text()).trim().split("\n")).toHaveLength(121);
+  expect(
+    (await (await request.get("/api/results")).json()).rq1.checks,
+  ).toHaveLength(60);
+});
