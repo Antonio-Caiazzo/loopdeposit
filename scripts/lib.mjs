@@ -28,10 +28,16 @@ export async function fresh() {
   };
 }
 export async function local() {
-  const provider = new JsonRpcProvider("http://127.0.0.1:8545", undefined, {
-    cacheTimeout: -1,
-    batchMaxCount: 1,
-  });
+  const provider = new JsonRpcProvider(
+    process.env.LOOP_E2E === "1"
+      ? "http://127.0.0.1:8546"
+      : "http://127.0.0.1:8545",
+    undefined,
+    {
+      cacheTimeout: -1,
+      batchMaxCount: 1,
+    },
+  );
   if (
     (await provider.getNetwork()).chainId !== 31337n ||
     !(await provider.send("hardhat_metadata", [])).instanceId
@@ -58,7 +64,11 @@ export async function seed(actors, c, count = 10) {
     );
 }
 export async function readContract(provider, actors) {
-  const info = JSON.parse(fs.readFileSync(".local/network.json"));
+  const info = JSON.parse(
+    fs.readFileSync(
+      process.env.LOOP_E2E === "1" ? ".local/test.json" : ".local/network.json",
+    ),
+  );
   if (
     info.instance !==
       (await provider.send("hardhat_metadata", [])).instanceId ||

@@ -12,5 +12,8 @@ const info = {
   actors: actors.slice(0, 9).map((a) => a.address),
 };
 fs.mkdirSync(".local", { recursive: true });
-fs.writeFileSync(".local/network.json", JSON.stringify(info));
+fs.writeFileSync(
+  process.env.LOOP_E2E === "1" ? ".local/test.json" : ".local/network.json",
+  JSON.stringify(info),
+);
 console.log("LoopDeposit locale", address);

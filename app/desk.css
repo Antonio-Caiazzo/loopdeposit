@@ -1,0 +1,280 @@
+.desk {
+  max-width: 1120px;
+  padding-top: 12px;
+  padding-bottom: 70px;
+  overflow-wrap: anywhere;
+}
+.desk h1,
+.lab h1 {
+  font-size: clamp(35px, 4vw, 54px);
+  margin: 26px 0;
+}
+.desk h2,
+.lab h2 {
+  font-size: 24px;
+  letter-spacing: -0.04em;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.desk h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+.desk p,
+.desk small,
+.lab p {
+  color: var(--muted);
+}
+.toolbar {
+  padding: 16px 0;
+  border-block: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.toolbar label,
+.context button,
+.tabs,
+.summaryBox,
+.stats,
+.check,
+.desk form,
+.ticket,
+.qr span {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.desk select,
+.desk input:not([type="checkbox"]) {
+  background: white;
+  border: 1px solid #aebfb4;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: var(--ink);
+  height: 46px;
+  font-size: 16px;
+  max-width: 100%;
+}
+.desk label {
+  font-size: 14px;
+  font-weight: 650;
+}
+.desk small {
+  display: block;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.context button {
+  justify-content: end;
+  font-size: 13px;
+  gap: 6px;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+.tabs {
+  gap: 26px;
+}
+.tabs button {
+  font-weight: 680;
+  min-height: 48px;
+  color: var(--muted);
+  border-bottom: 3px solid transparent;
+}
+.tabs [aria-pressed="true"] {
+  color: var(--green);
+  border-color: var(--green);
+}
+.summaryBox,
+.stats {
+  padding: 27px 32px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 20px;
+  gap: 22px 9%;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+.summaryBox b,
+.stats b {
+  font: 740 clamp(23px, 2.4vw, 33px)/1.35 var(--head);
+  letter-spacing: -0.04em;
+  display: block;
+  margin-top: 3px;
+}
+.stats {
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--leaf);
+  color: var(--ink);
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+  align-items: start;
+}
+.columns > * {
+  min-width: 0;
+}
+.receipt,
+.ledger {
+  padding: 24px 0;
+  margin-top: 14px;
+}
+.receipt {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 20px;
+  padding: clamp(16px, 2.1vw, 30px);
+}
+.desk form {
+  align-items: flex-end;
+  margin: 17px 0;
+}
+.desk form label {
+  flex: 1 1 152px;
+  min-width: 0;
+}
+.desk input:not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+}
+.ticket {
+  justify-content: space-between;
+  border-block: 1px dashed #b6c8bc;
+  padding: 16px 0 20px;
+  margin: 20px 0;
+}
+.ticket b {
+  color: var(--green);
+}
+.ticket p {
+  font-size: 15px;
+  margin-top: 6px;
+}
+.qr span {
+  justify-content: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 13px;
+}
+.qr img {
+  width: 128px;
+}
+.quick {
+  min-height: 44px;
+  text-decoration: underline;
+  color: var(--green);
+  font-weight: 650;
+}
+.line,
+.ledger details {
+  padding: 16px 0;
+  width: 100%;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  gap: 8px;
+  font-size: 15px;
+}
+.line svg {
+  flex-shrink: 0;
+}
+.line span {
+  color: var(--muted);
+}
+.line:hover,
+summary:hover,
+.quick:hover {
+  color: var(--green);
+  background: #eff5ee;
+}
+summary {
+  cursor: pointer;
+  font-weight: 660;
+  line-height: 1.75;
+}
+summary span {
+  float: right;
+  font-weight: 480;
+  color: var(--muted);
+  font-size: 14px;
+}
+.ledger details p {
+  clear: both;
+  margin: 10px 0;
+}
+.check {
+  min-height: 44px;
+  flex-wrap: nowrap;
+}
+.check input {
+  width: 21px;
+  height: 21px;
+  accent-color: var(--green);
+}
+.stack {
+  display: grid;
+  gap: 16px;
+}
+.notice {
+  background: var(--leaf);
+  color: var(--ink);
+  border-radius: 12px;
+  margin: 16px 0;
+  padding: 16px;
+  font-weight: 650;
+}
+.desk footer {
+  padding-top: 24px;
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.receipt p svg {
+  display: inline;
+}
+@media (max-width: 850px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .desk .summaryBox,
+  .stats {
+    padding: 20px;
+    gap: 18px 24px;
+  }
+  .context {
+    flex-wrap: wrap;
+    gap: 0;
+    padding: 10px 0;
+  }
+  .qr img {
+    width: 108px;
+  }
+  .desk .summaryBox div {
+    font-size: 14px;
+  }
+  .desk .line {
+    font-size: 14px;
+  }
+  .toolbar {
+    gap: 10px;
+  }
+  .toolbar label {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .desk select {
+    max-width: 62%;
+  }
+  .desk summary span {
+    float: none;
+    display: block;
+  }
+  .ticket p {
+    font-size: 14px;
+  }
+}
