@@ -11,3 +11,9 @@ cache/
 playwright-report/
 test-results/
 next-env.d.ts
+
+/Esame/
+*.docx
+*.pptx
+*.pdf
+/LoopDeposit-Esame.zip

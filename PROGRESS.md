@@ -5,4 +5,4 @@
 - [x] #3 Frontend e QR
 - [x] #4 Verifica di sicurezza
 - [x] #5 Misure e laboratorio
-- [ ] #6 Documenti e demo
+- [x] #6 Documenti e demo
